@@ -18,5 +18,6 @@ applications Discord et Google) est dans
 
 ## Hébergement
 
-Prévu sur le Raspberry Pi du projet (v3.2), derrière une adresse HTTPS
-(tunnel ou proxy), en service systemd.
+Sur le Raspberry Pi du projet, en services systemd (serveur + bot), derrière
+une adresse HTTPS (Cloudflare Tunnel ou Caddy). Procédure :
+[deploy/README.md](https://github.com/Pierre-Pln-Bys/ProjectSplendor/blob/main/deploy/README.md).

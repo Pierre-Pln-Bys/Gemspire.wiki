@@ -5,6 +5,7 @@
 - [[Règles du jeu|Regles-du-jeu]]
 - [[Version graphique|Version-graphique]]
 - [[Jouer en ligne|Jouer-en-ligne]]
+- [[Discord]]
 - [[Version console|Version-console]]
 - [[Développement|Developpement]]
 - [[Serveur]]

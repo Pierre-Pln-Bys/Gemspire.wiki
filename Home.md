@@ -12,7 +12,7 @@ d'un projet de 1re année à l'ENSEIRB-MATMECA.
 - **Sauvegarde** et reprise des parties.
 - **En ligne** : connexion Discord/Google, salons avec code, classement Elo.
 
-Version actuelle : **3.1.0** — [télécharger](https://github.com/Pierre-Pln-Bys/ProjectSplendor/releases/latest)
+Version actuelle : **3.2.0** — [télécharger](https://github.com/Pierre-Pln-Bys/ProjectSplendor/releases/latest)
 
 ## Pages
 
@@ -22,6 +22,7 @@ Version actuelle : **3.1.0** — [télécharger](https://github.com/Pierre-Pln-B
 | [[Règles du jeu|Regles-du-jeu]] | Les règles implémentées, mode par mode |
 | [[Version graphique|Version-graphique]] | Jouer à la souris |
 | [[Jouer en ligne|Jouer-en-ligne]] | Comptes, salons, Elo |
+| [[Discord]] | Rich Presence, invitations, salon vocal « Crée ta partie » |
 | [[Version console|Version-console]] | Jouer au clavier dans le terminal |
 | [[Serveur]] | Le serveur en ligne |
 | [[Développement|Developpement]] | Architecture du code, compilation, tests |
