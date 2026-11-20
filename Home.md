@@ -4,13 +4,14 @@ Adaptation du jeu de société **Splendor** en C++17, réalisée dans le cadre
 d'un projet de 1re année à l'ENSEIRB-MATMECA.
 
 - **Version graphique** : plateau dessiné comme la vraie table, jeu à la
-  souris.
+  souris ou au clavier, un seul exécutable pour Windows et Linux.
 - **Version console** : le même plateau en caractères, joué au clavier.
 - **Deux modes** : partie **rapide** (sans or ni réservation) et partie
   **classique** (règles complètes).
-- 2 à 4 joueurs sur le même écran.
+- 2 à 4 joueurs sur le même écran, humains ou **ordinateur** (facile, moyen).
+- **Sauvegarde** et reprise des parties.
 
-Version actuelle : **2.1.0** — [télécharger](https://github.com/Pierre-Pln-Bys/ProjectSplendor/releases/latest)
+Version actuelle : **3.0.0** — [télécharger](https://github.com/Pierre-Pln-Bys/ProjectSplendor/releases/latest)
 
 ## Pages
 

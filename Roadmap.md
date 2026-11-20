@@ -7,9 +7,10 @@ Le suivi des tâches se fait dans le
 
 | Version | Contenu |
 |---|---|
-| v2.2 | Fondations : CI à chaque push, déroulement du tour partagé et testé |
-| v2.3 | Adversaires ordinateur (facile, moyen) |
-| v2.4 | Sauvegarde et reprise d'une partie |
-| **v3.0** | Interface graphique raylib : un seul exécutable sous Windows et Linux |
+| v2.2 ✔ | Fondations : CI à chaque push, déroulement du tour partagé et testé |
+| v2.3 ✔ | Adversaires ordinateur (facile, moyen) |
+| v2.4 ✔ | Sauvegarde et reprise d'une partie |
+| **v3.0** ✔ | Interface graphique raylib : un seul exécutable sous Windows et Linux |
 | v3.1 | Serveur, comptes Google/Discord sans mot de passe, parties en ligne, Elo |
-| v3.2 | Discord : Rich Presence, invitations, partage dans un serveur |
+| v3.2 | Discord : Rich Presence, invitations, bot « Crée ta partie », serveur sur Raspberry Pi |
+| v4 | Communauté (chat, spectateurs, saisons, amis) et audit de sécurité |

@@ -3,44 +3,49 @@
 ## Télécharger (recommandé)
 
 Sur la page [Releases](https://github.com/Pierre-Pln-Bys/ProjectSplendor/releases/latest),
-téléchargez directement le fichier qui correspond à votre système (pas de
-zip) :
+téléchargez directement le fichier de votre système (pas de zip, rien à
+installer) :
 
-| Fichier | Système | Remarque |
+| Fichier | Système | Contenu |
 |---|---|---|
-| `splendor-windows.exe` | Windows | version console ; double-cliquez pour jouer |
-| `splendor-linux` | Linux x86_64 | version console, aucune dépendance |
-| `splendor-gui-linux` | Linux x86_64 | version graphique ; nécessite GTK 3 (présent sur la plupart des bureaux) |
+| `splendor-windows.exe` | Windows | **jeu graphique** ; double-cliquez pour jouer |
+| `splendor-linux` | Linux x86_64 | **jeu graphique** |
+| `splendor-console-windows.exe` | Windows | version console |
+| `splendor-console-linux` | Linux x86_64 | version console |
 
 Sous Linux, rendez le fichier exécutable une fois, puis lancez-le :
 
 ```bash
-chmod +x splendor-gui-linux
-./splendor-gui-linux
+chmod +x splendor-linux
+./splendor-linux
 ```
 
-Si la version graphique ne démarre pas, installez GTK 3 :
+> Windows peut afficher « Windows a protégé votre ordinateur » pour un
+> programme non signé : cliquez sur « Informations complémentaires » puis
+> « Exécuter quand même ».
 
-```bash
-sudo apt install libgtk-3-0
-```
-
-> Windows : il n'existe pas encore de version graphique en `.exe` unique
-> (GTK demande trop de DLL). Elle est prévue en **v3.0** avec raylib, voir
-> la [[Roadmap]].
+La sauvegarde (`partie.splendor`) est écrite dans le dossier d'où le jeu est
+lancé.
 
 ## Compiler depuis les sources
 
-Prérequis : `g++` (C++17), `make`, et pour la version graphique
-`libgtk-3-dev`.
+raylib est incluse dans le dépôt (`third_party/raylib`) et compilée au premier
+`make`. Sous Linux (Debian/Ubuntu) :
 
 ```bash
 git clone https://github.com/Pierre-Pln-Bys/ProjectSplendor.git
 cd ProjectSplendor
-sudo apt install build-essential libgtk-3-dev
-make          # construit ./splendor et ./splendor-gui
-make test     # lance les tests
+sudo apt install build-essential libx11-dev libxrandr-dev libxinerama-dev libxcursor-dev libxi-dev libgl1-mesa-dev
+make          # ./splendor-gui et ./splendor
+make test     # tests de la logique
 ```
 
-`make splendor` construit seulement la version console (aucune
-dépendance).
+Sous Windows : installer [MSYS2](https://www.msys2.org/), puis dans le
+terminal UCRT64 :
+
+```bash
+pacman -S make mingw-w64-ucrt-x86_64-gcc
+make
+```
+
+`make splendor` construit seulement la version console (aucune dépendance).
