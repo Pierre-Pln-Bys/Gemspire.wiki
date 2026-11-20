@@ -1,1 +1,32 @@
-Welcome to the ProjectSplendor wiki!
+# Splendor
+
+Adaptation du jeu de société **Splendor** en C++17, réalisée dans le cadre
+d'un projet de 1re année à l'ENSEIRB-MATMECA.
+
+- **Version graphique** : plateau dessiné comme la vraie table, jeu à la
+  souris.
+- **Version console** : le même plateau en caractères, joué au clavier.
+- **Deux modes** : partie **rapide** (sans or ni réservation) et partie
+  **classique** (règles complètes).
+- 2 à 4 joueurs sur le même écran.
+
+Version actuelle : **2.1.0** — [télécharger](https://github.com/Pierre-Pln-Bys/ProjectSplendor/releases/latest)
+
+## Pages
+
+| Page | Contenu |
+|---|---|
+| [[Installation]] | Télécharger ou compiler le jeu |
+| [[Règles du jeu|Regles-du-jeu]] | Les règles implémentées, mode par mode |
+| [[Version graphique|Version-graphique]] | Jouer à la souris |
+| [[Version console|Version-console]] | Jouer au clavier dans le terminal |
+| [[Développement|Developpement]] | Architecture du code, compilation, tests |
+| [[Publier une version|Publier-une-version]] | Versionnage et releases automatiques |
+| [[Roadmap]] | Ce qui est prévu jusqu'à la v3 |
+
+## Liens
+
+- [Code source](https://github.com/Pierre-Pln-Bys/ProjectSplendor)
+- [Releases](https://github.com/Pierre-Pln-Bys/ProjectSplendor/releases)
+- [Roadmap détaillée](https://github.com/Pierre-Pln-Bys/ProjectSplendor/blob/main/ROADMAP.md)
+- [CHANGELOG](https://github.com/Pierre-Pln-Bys/ProjectSplendor/blob/main/CHANGELOG.md)
