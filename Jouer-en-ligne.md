@@ -31,7 +31,9 @@ cours** pour reprendre.
 Chaque compte commence à **1000**. À la fin d'une partie, chaque joueur
 « gagne » contre ceux qu'il devance et « perd » contre ceux qui le devancent
 (égalité : match nul) ; la variation est divisée par le nombre d'adversaires.
-Le **classement** (bouton du menu en ligne) montre les 50 meilleurs.
+Chaque tour dure au plus **2 minutes** (temps affiché en haut à gauche). Passé ce délai le tour passe ; après **3 tours manqués d'affilée**, ou avec le bouton **Abandonner** (deux clics), le joueur est classé dernier et perd de l'Elo, et la partie continue entre les autres.
+
+Le **classement** (bouton du menu en ligne) montre les 50 meilleurs ; il est aussi sur https://splendor.epsilon-forge.fr/classement.
 
 ## Adresse du serveur
 
