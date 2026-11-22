@@ -18,8 +18,8 @@ Le workflow `.github/workflows/release.yml` se déclenche sur les tags
 **majeurs** (`vX.0.0`). Il lance les tests, compile sous Linux et Windows, et
 attache à la release GitHub :
 
-- `splendor-windows.exe` et `splendor-linux` (jeu graphique autonome)
-- `splendor-console-windows.exe` et `splendor-console-linux`
+- `gemspire-windows.exe` et `gemspire-linux` (jeu graphique autonome)
+- `gemspire-console-windows.exe` et `gemspire-console-linux`
 
 Pour publier les exécutables d'une version mineure ou d'un tag existant,
 lancez le workflow à la main :

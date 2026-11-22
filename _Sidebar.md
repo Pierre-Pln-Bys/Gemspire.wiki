@@ -1,4 +1,4 @@
-**Splendor**
+**Gemspire**
 
 - [[Accueil|Home]]
 - [[Installation]]

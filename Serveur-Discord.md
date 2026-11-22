@@ -1,6 +1,6 @@
 # Serveur Discord : le hub du jeu
 
-Configuration conseillée du serveur Discord de Splendor, et ce que fait le
+Configuration conseillée du serveur Discord de Gemspire, et ce que fait le
 bot. À faire par un administrateur du serveur.
 
 ## 1. Réglages du serveur
@@ -19,8 +19,8 @@ bot. À faire par un administrateur du serveur.
 |---|---|---|
 | `Admin` | propriétaires | tout |
 | `Modérateur` | modérateurs | commandes `/mod ...` du bot, gérer les messages, exclure temporairement |
-| **rôle du bot Splendor** | le bot | doit être **au-dessus** de `Joueur` pour pouvoir le donner |
-| `Joueur` | donné par `/link` (`/lier`) | membres qui ont relié leur compte Splendor |
+| **rôle du bot Gemspire** | le bot | doit être **au-dessus** de `Joueur` pour pouvoir le donner |
+| `Joueur` | donné par `/link` (`/lier`) | membres qui ont relié leur compte Gemspire |
 | `Parties` | au choix (onboarding) | mentionné pour les nouvelles parties |
 
 ## 3. Salons
@@ -71,7 +71,7 @@ Les commandes sont en anglais ; Discord les affiche en français (entre parenth�
 |---|---|
 | `/leaderboard` (`/classement`) | top 10 |
 | `/profile` (`/profil`) `[member] [username]` | Elo, rang, parties, victoires |
-| `/link` (`/lier`) | vérifie que votre Discord est relié à Splendor et donne le rôle `Joueur` |
+| `/link` (`/lier`) | vérifie que votre Discord est relié à Gemspire et donne le rôle `Joueur` |
 | `/play` (`/jouer`) | liens de téléchargement et du site |
 | `/rules` (`/regles`) | règles en bref |
 | `/report` (`/signaler`) `username reason` | prévient les modérateurs (dans `#moderation`) |
@@ -80,7 +80,7 @@ Les commandes sont en anglais ; Discord les affiche en français (entre parenth�
 
 Réservées au rôle `Modérateur` et aux administrateurs ; chaque action est
 écrite dans `#moderation`. Elles sont masquées aux autres membres (réglable
-dans *Paramètres du serveur > Intégrations > Splendor*).
+dans *Paramètres du serveur > Intégrations > Gemspire*).
 
 | Commande | Effet |
 |---|---|

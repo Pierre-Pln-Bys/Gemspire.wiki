@@ -1,9 +1,9 @@
 # Roadmap
 
-Le détail est dans [ROADMAP.md](https://github.com/Pierre-Pln-Bys/ProjectSplendor/blob/main/ROADMAP.md).
+Le détail est dans [ROADMAP.md](https://github.com/Pierre-Pln-Bys/Gemspire/blob/main/ROADMAP.md).
 Le suivi des tâches se fait dans le
 [GitHub Project](https://github.com/users/Pierre-Pln-Bys/projects/2) et les
-[jalons](https://github.com/Pierre-Pln-Bys/ProjectSplendor/milestones).
+[jalons](https://github.com/Pierre-Pln-Bys/Gemspire/milestones).
 
 | Version | Contenu |
 |---|---|

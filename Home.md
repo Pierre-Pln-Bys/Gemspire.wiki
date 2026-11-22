@@ -1,6 +1,6 @@
-# Splendor
+# Gemspire
 
-Adaptation du jeu de société **Splendor** en C++17, réalisée dans le cadre
+Adaptation du jeu de société **Gemspire** en C++17, réalisée dans le cadre
 d'un projet de 1re année à l'ENSEIRB-MATMECA.
 
 - **Version graphique** : plateau dessiné comme la vraie table, jeu à la
@@ -12,7 +12,7 @@ d'un projet de 1re année à l'ENSEIRB-MATMECA.
 - **Sauvegarde** et reprise des parties.
 - **En ligne** : connexion Discord/Google, salons avec code, classement Elo.
 
-Version actuelle : **3.2.0** — [télécharger](https://github.com/Pierre-Pln-Bys/ProjectSplendor/releases/latest)
+Version actuelle : **3.2.0** — [télécharger](https://github.com/Pierre-Pln-Bys/Gemspire/releases/latest)
 
 ## Pages
 
@@ -31,7 +31,7 @@ Version actuelle : **3.2.0** — [télécharger](https://github.com/Pierre-Pln-B
 
 ## Liens
 
-- [Code source](https://github.com/Pierre-Pln-Bys/ProjectSplendor)
-- [Releases](https://github.com/Pierre-Pln-Bys/ProjectSplendor/releases)
-- [Roadmap détaillée](https://github.com/Pierre-Pln-Bys/ProjectSplendor/blob/main/ROADMAP.md)
-- [CHANGELOG](https://github.com/Pierre-Pln-Bys/ProjectSplendor/blob/main/CHANGELOG.md)
+- [Code source](https://github.com/Pierre-Pln-Bys/Gemspire)
+- [Releases](https://github.com/Pierre-Pln-Bys/Gemspire/releases)
+- [Roadmap détaillée](https://github.com/Pierre-Pln-Bys/Gemspire/blob/main/ROADMAP.md)
+- [CHANGELOG](https://github.com/Pierre-Pln-Bys/Gemspire/blob/main/CHANGELOG.md)

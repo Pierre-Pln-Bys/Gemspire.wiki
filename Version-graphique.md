@@ -1,7 +1,7 @@
 # Version graphique
 
 ```bash
-./splendor-gui      # ou splendor-windows.exe / splendor-linux
+./splendor-gui      # ou gemspire-windows.exe / gemspire-linux
 ```
 
 ## Accueil et nouvelle partie
