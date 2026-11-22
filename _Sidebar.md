@@ -6,6 +6,7 @@
 - [[Version graphique|Version-graphique]]
 - [[Jouer en ligne|Jouer-en-ligne]]
 - [[Discord]]
+- [[Serveur Discord|Serveur-Discord]]
 - [[Version console|Version-console]]
 - [[Développement|Developpement]]
 - [[Serveur]]

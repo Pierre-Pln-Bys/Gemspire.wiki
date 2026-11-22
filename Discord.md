@@ -27,7 +27,11 @@ Sur un serveur Discord où le bot Splendor est installé :
    dans le jeu : choisissez le mode et le nombre de joueurs.
 3. Le salon vocal est limité à ce nombre de places et le code de la partie y
    est annoncé. Vos amis rejoignent le vocal puis tapent le code.
-4. Quand tout le monde est parti, le salon vocal est supprimé.
+4. Quand tout le monde est parti depuis 30 secondes, le salon vocal est
+   supprimé.
+
+Commandes du bot, salon `#classement` et modération : voir
+[[Serveur Discord|Serveur-Discord]].
 
 Si le jeu n'est pas ouvert, le bot attend 2 minutes.
 
