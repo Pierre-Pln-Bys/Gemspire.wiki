@@ -35,6 +35,6 @@ Le **classement** (bouton du menu en ligne) montre les 50 meilleurs.
 
 ## Adresse du serveur
 
-Par défaut, le jeu se connecte au serveur officiel (configuré à la
-publication). Pour un autre serveur : variable `SPLENDOR_SERVER` ou fichier
+Par défaut, le jeu se connecte au serveur officiel
+`https://splendor.epsilon-forge.fr` (Raspberry Pi du projet). Pour un autre serveur : variable `SPLENDOR_SERVER` ou fichier
 `serveur.txt` contenant l'adresse, à côté du jeu.
