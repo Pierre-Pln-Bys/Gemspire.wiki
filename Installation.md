@@ -1,5 +1,7 @@
 # Installation
 
+**Sans rien installer** : jouez dans le navigateur (ordinateur ou téléphone tenu à l'horizontale) sur https://splendor.epsilon-forge.fr/play/.
+
 ## Télécharger (recommandé)
 
 Sur la page [Releases](https://github.com/Pierre-Pln-Bys/ProjectSplendor/releases/latest),

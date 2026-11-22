@@ -15,6 +15,6 @@ Le suivi des tâches se fait dans le
 | v3.2 ✔ | Discord : Rich Presence, invitations, bot « Crée ta partie » ; serveur en ligne sur le Raspberry Pi |
 | v3.3 ✔ | Temps de jeu et abandon en ligne, corrections de l'interface, site web : accueil, classement, conditions, confidentialité |
 | v3.4 ✔ | Serveur Discord : #classement, commandes du bot, modération (voir [[Serveur Discord|Serveur-Discord]]) |
-| v3.5 | Jouer sur mobile dans le navigateur (WebAssembly) |
+| v3.5 ✔ | Jouer dans le navigateur et sur téléphone (WebAssembly), site bilingue, bot en anglais |
 | **v4** | Publication (Google, vérification Discord, signature Windows) et **test d'intrusion** |
 | v5 | Communauté : chat, commandes du bot, spectateurs, saisons, amis, succès |

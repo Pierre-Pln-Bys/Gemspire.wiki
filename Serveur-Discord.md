@@ -20,7 +20,7 @@ bot. À faire par un administrateur du serveur.
 | `Admin` | propriétaires | tout |
 | `Modérateur` | modérateurs | commandes `/mod ...` du bot, gérer les messages, exclure temporairement |
 | **rôle du bot Splendor** | le bot | doit être **au-dessus** de `Joueur` pour pouvoir le donner |
-| `Joueur` | donné par `/lier` | membres qui ont relié leur compte Splendor |
+| `Joueur` | donné par `/link` (`/lier`) | membres qui ont relié leur compte Splendor |
 | `Parties` | au choix (onboarding) | mentionné pour les nouvelles parties |
 
 ## 3. Salons
@@ -63,16 +63,18 @@ https://discord.com/oauth2/authorize?client_id=ID&scope=bot+applications.command
 
 Aucun *Privileged Gateway Intent* n'est nécessaire : laissez-les désactivés.
 
+Les commandes sont en anglais ; Discord les affiche en français (entre parenthèses) aux membres dont l'application est en français.
+
 ### Commandes pour tous
 
 | Commande | Effet |
 |---|---|
-| `/classement` | top 10 |
-| `/profil [membre] [pseudo]` | Elo, rang, parties, victoires |
-| `/lier` | vérifie que votre Discord est relié à Splendor et donne le rôle `Joueur` |
-| `/jouer` | liens de téléchargement et du site |
-| `/regles` | règles en bref |
-| `/signaler pseudo raison` | prévient les modérateurs (dans `#moderation`) |
+| `/leaderboard` (`/classement`) | top 10 |
+| `/profile` (`/profil`) `[member] [username]` | Elo, rang, parties, victoires |
+| `/link` (`/lier`) | vérifie que votre Discord est relié à Splendor et donne le rôle `Joueur` |
+| `/play` (`/jouer`) | liens de téléchargement et du site |
+| `/rules` (`/regles`) | règles en bref |
+| `/report` (`/signaler`) `username reason` | prévient les modérateurs (dans `#moderation`) |
 
 ### Commandes des modérateurs (`/mod`)
 
@@ -82,11 +84,11 @@ dans *Paramètres du serveur > Intégrations > Splendor*).
 
 | Commande | Effet |
 |---|---|
-| `/mod historique pseudo` | 15 dernières parties (adversaires, Elo) et alerte si les mêmes adversaires reviennent très souvent |
-| `/mod ban pseudo jours raison` | suspend le compte de jeu (0 jour = définitif) : déconnexion, abandon de ses parties en cours, retrait du classement |
-| `/mod unban pseudo` | réactive le compte |
-| `/mod annuler-partie numero` | rend l'Elo d'une partie truquée (numéro donné par l'historique) |
-| `/mod supprimer-compte pseudo` | suppression à la demande du joueur (RGPD) |
+| `/mod history` (`historique`) | 15 dernières parties (adversaires, Elo) et alerte si les mêmes adversaires reviennent très souvent |
+| `/mod ban username days reason` | suspend le compte de jeu (0 jour = définitif) : déconnexion, abandon de ses parties en cours, retrait du classement |
+| `/mod unban username` | réactive le compte |
+| `/mod cancel-game` (`annuler-partie`) `number` | rend l'Elo d'une partie truquée (numéro donné par l'historique) |
+| `/mod delete-account` (`supprimer-compte`) `username` | suppression à la demande du joueur (RGPD) |
 
 Le bannissement du **jeu** est distinct du bannissement **Discord** : pour un
 tricheur, faire les deux.
