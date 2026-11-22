@@ -1,9 +1,10 @@
 # Gemspire
 
-Adaptation du jeu de société **Gemspire** en C++17, réalisée dans le cadre
-d'un projet de 1re année à l'ENSEIRB-MATMECA.
+**Gemspire** : jeu de gemmes, de cartes et de nobles, en C++17, réalisé dans
+le cadre d'un projet de 1re année à l'ENSEIRB-MATMECA. Libre (GPL-3.0).
+Jouable dans le navigateur : https://gemspire.epsilon-forge.fr/play/
 
-- **Version graphique** : plateau dessiné comme la vraie table, jeu à la
+- **Version graphique** : plateau dessiné comme une vraie table de jeu, jeu à la
   souris ou au clavier, un seul exécutable pour Windows et Linux.
 - **Version console** : le même plateau en caractères, joué au clavier.
 - **Deux modes** : partie **rapide** (sans or ni réservation) et partie
